@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KMP BIM Consultants</title>
+<style>
+/* Reset & base */
+* { box-sizing: border-box; margin:0; padding:0; }
+body { font-family: 'Montserrat', sans-serif; background:#f8f9fa; color:#333; line-height:1.6; }
+a { text-decoration:none; color:inherit; }
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg,#1A237E,#3949AB);
+  color:#fff;
+  text-align:center;
+  padding:60px 20px;
+}
+header img { max-width:160px; margin-bottom:20px; border-radius:10px; }
+header h1 { font-size:2.5em; font-weight:700; margin-bottom:10px; }
+header p { font-size:1.2em; font-weight:300; }
+
+/* SECTIONS */
+section { max-width:1000px; margin:40px auto; background:#fff; border-radius:12px; padding:50px 30px; box-shadow:0 6px 18px rgba(0,0,0,0.1); }
+h2 { color:#1A237E; font-size:2em; text-align:center; margin-bottom:30px; }
+p { font-size:1.05em; margin-bottom:20px; text-align:justify; }
+
+/* SERVICES & PORTFOLIO CARDS */
+.services, .portfolio { display:flex; flex-wrap:wrap; justify-content:center; gap:25px; }
+.card { background:#f9f9f9; flex:1 1 280px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.08); padding:20px; text-align:center; transition: transform 0.3s; }
+.card:hover { transform: translateY(-5px); }
+.card img { width:100%; border-radius:10px; margin-bottom:15px; }
+.card h3 { color:#1A237E; margin-bottom:10px; font-size:1.3em; }
+.card p { font-size:1em; color:#555; }
+
+/* BUTTONS */
+button { background:#1A237E; color:#fff; border:none; padding:14px 30px; border-radius:8px; cursor:pointer; font-size:1.1em; transition: 0.3s; }
+button:hover { background:#0d1b5a; }
+
+/* FOOTER */
+footer { background:#333; color:#fff; text-align:center; padding:25px; margin-top:40px; border-top:5px solid #1A237E; font-size:0.95em; }
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  .services, .portfolio { flex-direction:column; align-items:center; }
+  header h1 { font-size:2em; }
+  header p { font-size:1em; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <!-- LOGO PLACEHOLDER -->
+  <img src="data:image/png;base64,BASE64_LOGO_HERE" alt="KMP BIM Consultants Logo">
+  <h1>KMP BIM Consultants</h1>
+  <p>Delivering Clarity Through BIM | Architecture | Structural | Interior Design</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>KMP BIM Consultants is a professional BIM and design consultancy delivering precise, coordinated, and execution-ready solutions for architectural, structural, and interior projects. All projects are executed directly by Founder & Proprietor <strong>Keshav M Pola</strong>, ensuring accountability, transparency, and technical accuracy.</p>
+  <!-- PROFESSIONAL PORTRAIT -->
+  <img src="data:image/jpeg;base64,BASE64_PHOTO1_HERE" alt="Professional Portrait" style="width:100%; max-width:600px; display:block; margin:30px auto 0;">
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>BIM Modeling</h3>
+      <p>LOD 300–500, fully coordinated 3D models for design clarity and constructability.</p>
+    </div>
+    <div class="card">
+      <h3>Architectural & Structural Drawings</h3>
+      <p>Execution-ready drawings with accurate detailing and site-ready documentation.</p>
+    </div>
+    <div class="card">
+      <h3>Interior Design & Space Planning</h3>
+      <p>Functional layouts, 3D visualization, and realistic interior planning for projects.</p>
+    </div>
+    <div class="card">
+      <h3>3D Modeling & Visualization</h3>
+      <p>High-quality renders, walkthroughs, and presentations for client approvals.</p>
+    </div>
+    <div class="card">
+      <h3>Quantity Take-Off & Documentation</h3>
+      <p>Accurate BOQs, schedules, and technical documentation for efficient project execution.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Portfolio Preview</h2>
+  <div class="portfolio">
+    <div class="card">
+      <img src="data:image/jpeg;base64,BASE64_PHOTO2_HERE" alt="Interior/BIM Workstation">
+      <p>Office / BIM Workstation Project</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact Us</h2>
+  <p>Email: <a href="mailto:info@kmpbim.com">info@kmpbim.com</a><br>
+     Phone: +91 XXXXX XXXXX<br>
+     Location: India</p>
+  <button onclick="window.location='mailto:info@kmpbim.com';">Get in Touch</button>
+</section>
+
+<footer>
+  <p>© 2026 KMP BIM Consultants – All rights reserved</p>
+</footer>
+
+</body>
+</html>
